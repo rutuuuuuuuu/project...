@@ -3,7 +3,7 @@ import Image from "next/image";
 
 export default function Home() {
   return (
-    <div className="bg-white w-screen h-screen">
+    <div className="bg-[#ECE8E0] w-screen h-screen">
       <Header />
       <HeroTitle />
       <HeroSection />
